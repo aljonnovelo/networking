@@ -1,3 +1,5 @@
 - the cable
-- the connectors RJ-45
-- the matching ports RJ-45
+- the connectors 
+- the matching ports 
+
+[[explain wired and wireless LAN]]

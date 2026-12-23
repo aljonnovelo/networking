@@ -1,0 +1,7 @@
+- the term ethernet shared media refers to designs that use hubs, require CSMA/CD, and therefore share the bandwidth
+- the term ethernet point-to-point emphasizes the fact that in a network built with switches, each link works independently of the others
+- remember the length of bytes (ex. ethernet frame parts)
+- check the number of required answers
+- check how devices are connected (ex. wired LAN)
+- check pin positions of devices (ex. pins 1,2 for PC, routers, wireless AP)
+- read carefully positions of bytes (ex. OUI is in the first 3 bytes)

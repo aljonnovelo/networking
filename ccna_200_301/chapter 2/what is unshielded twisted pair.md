@@ -4,3 +4,5 @@ when electrical current passes over any wire, it creates electromagnetic interfe
 
 twisting the wire pairs together helps cancel out most of the EMI so most networking physical links that use copper wires use twisted pairs
 
+[[what does transmission with and without crosstalk look like]]
+
