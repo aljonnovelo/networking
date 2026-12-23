@@ -1,0 +1,3 @@
+- the cable
+- the connectors RJ-45
+- the matching ports RJ-45
