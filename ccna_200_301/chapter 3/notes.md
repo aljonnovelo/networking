@@ -1,0 +1,1 @@
+- instead of using a "what" question, use "how" or "why"

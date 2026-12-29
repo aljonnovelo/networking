@@ -1,0 +1,1 @@
+point of presence of PoP is an Ethernet service provider location that allows customers to connect to
