@@ -1,0 +1,1 @@
+asking users to remember IP addresses would not be user friendly and could drive some people away from using computers at all
