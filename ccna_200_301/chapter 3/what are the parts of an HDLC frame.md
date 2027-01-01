@@ -7,3 +7,5 @@ control - no longer of use today for links between routers
 type - identifies the type of Layer 3 packet encapsulated inside the data portion of the frame
 
 FCS - identifies a field used by the error detection process
+
+[[what are leased-line WANs]]

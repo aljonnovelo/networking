@@ -7,3 +7,6 @@ it also defines the ARP reply message, which indeed lists both the original IP a
 hosts and routers remember the ARP results, keeping the information in their ARP cache or ARP table
 
 you can use "arp -a" to see ARP cache
+
+[[how do routers learn the MAC address of its destination]]
+[[why do we need IP address if we have MAC address]]

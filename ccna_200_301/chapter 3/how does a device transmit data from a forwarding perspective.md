@@ -13,3 +13,5 @@
 	- it checks the FCS, discards the old data-link header and trailer, and matches its own route for subnet
 	- its routing table entry for the destination device shows that that outgoing interface is its own ethernet interface but there is not next-hop router because it is connected directly to the subnet
 	- all it has to do is encapsulate the packet inside an new ethernet header and trailer with a destination ethernet address of the destination device's MAC address
+
+[[how does a router pass IP packet]]
